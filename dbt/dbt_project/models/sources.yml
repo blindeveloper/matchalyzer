@@ -1,0 +1,27 @@
+version: 2
+sources:
+  - name: dev
+    database: db
+    tables:
+      - name: raw_invoices
+        description: "Raw invoices data from ingestion pipeline"
+        columns:
+          - name: invoice_id
+          - name: company_id
+          - name: company_name
+          - name: counter_party
+          - name: created_at
+          - name: currency
+          - name: invoice_date
+          - name: invoice_due_date
+          - name: invoice_number
+          - name: totalAmount
+      - name: raw_invoice_transaction_matches
+        description: "Matches between invoices and transactions"
+        columns:
+          - name: invoice_id
+          - name: transaction_id
+          - name: expert_type
+          - name: expert_email
+          - name: expert_opinion
+          - name: created_at
